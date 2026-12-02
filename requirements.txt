@@ -1,0 +1,10 @@
+# Web Scraping – Books, IMDb Top 250 and World Weather
+# Install with: pip install -r requirements.txt
+
+requests
+beautifulsoup4
+pandas
+
+# Browser-based scraping (installed in the notebook)
+selenium
+webdriver-manager
